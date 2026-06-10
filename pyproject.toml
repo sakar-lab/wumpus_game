@@ -1,0 +1,19 @@
+[project]
+name = "wumpus"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "nltk>=3.9.4",
+]
+
+[project.scripts]
+wumpus-world = "wumpus_world.main:main"
+wumpus_world = "wumpus_world.main:main"
+wumpus-world-debug = "wumpus_world.gui.app:debug_main"
+wumpus_world_debug = "wumpus_world.gui.app:debug_main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
